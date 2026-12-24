@@ -2,21 +2,21 @@
 <img width="100%" src="https://raw.githubusercontent.com/mumumusf/mumumusf/main/assets/banner.jpg" alt="banner" />
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=30&center=true&vCenter=true&width=500&height=70&duration=4000&lines=🎮+Game+Loading...;⚡+System+Initializing...;&color=58A6FF" />
+  <img alt="Game Loading" src="https://readme-typing-svg.demolab.com/?font=Press+Start+2P&size=30&center=true&vCenter=true&width=500&height=70&duration=4000&lines=%F0%9F%8E%AE%20Game%20Loading...;%E2%9A%A1%20System%20Initializing...&color=58A6FF" />
 </h1>
 
 <div align="center">
-  <img src="https://profile-counter.glitch.me/mumumusf/count.svg" alt="👾 访客数" />
+  <img src="https://komarev.com/ghpvc/?username=mumumusf&label=%E8%AE%BF%E5%AE%A2%E6%95%B0&color=58A6FF&style=flat" alt="访客数" />
 </div>
 
 <h3>
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Press+Start+2P&size=20&center=true&vCenter=true&width=500&height=70&duration=4000&lines=⭐️+欢迎来到我的世界！;🎯+这里是一位热爱技术的开发者&color=58A6FF" />
+  <img alt="欢迎来到我的世界" src="https://readme-typing-svg.demolab.com/?size=20&center=true&vCenter=true&width=500&height=70&duration=4000&lines=%E2%AD%90%EF%B8%8F%20%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0%E6%88%91%E7%9A%84%E4%B8%96%E7%95%8C%EF%BC%81;%F0%9F%8E%AF%20%E8%BF%99%E9%87%8C%E6%98%AF%E4%B8%80%E4%BD%8D%E7%83%AD%E7%88%B1%E6%8A%80%E6%9C%AF%E7%9A%84%E5%BC%80%E5%8F%91%E8%80%85&color=58A6FF" />
 </h3>
 
 <div>
   <img src="https://img.shields.io/badge/🎮%20Web3-已解锁-brightgreen?style=for-the-badge&logo=web3.js" />
   <img src="https://img.shields.io/badge/🌐%20Blockchain-进行中-blue?style=for-the-badge&logo=blockchain.com" />
-  <img src="https://img.shields.io/badge/📜%20Smart Contract-学习中-orange?style=for-the-badge&logo=ethereum" />
+  <img src="https://img.shields.io/badge/📜%20Smart%20Contract-学习中-orange?style=for-the-badge&logo=ethereum" />
 </div>
 
 <h2>
@@ -25,8 +25,8 @@
 </h2>
 
 <div align="center">
-<img height="150px" src="https://github-readme-stats.vercel.app/api?username=mumumusf&hide_title=true&hide_border=true&show_icons=true&include_all_commits=true&line_height=21&theme=gruvbox&locale=cn" />
-<img height="150px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mumumusf&hide_title=true&hide_border=true&layout=compact&theme=gruvbox&locale=cn" />
+<img height="150px" alt="GitHub 统计" src="https://github-readme-stats.vercel.app/api?username=mumumusf&hide_title=true&hide_border=true&show_icons=true&line_height=21&theme=gruvbox&locale=cn&cache_seconds=86400" />
+<img height="150px" alt="常用语言" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mumumusf&hide_title=true&hide_border=true&layout=compact&theme=gruvbox&locale=cn&cache_seconds=86400" />
 </div>
 
 <h2>
@@ -51,7 +51,7 @@
 </h2>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mumumusf&theme=gruvbox&hide_border=true&locale=zh" />
+  <img alt="连续提交" src="https://streak-stats.demolab.com/?user=mumumusf&theme=gruvbox&hide_border=true&locale=zh" />
 </div>
 
 <h2>
@@ -60,7 +60,7 @@
 </h2>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mumumusf&theme=gruvbox&hide_border=true&area=true" />
+  <img alt="活跃度" src="https://github-readme-activity-graph.vercel.app/graph?username=mumumusf&theme=gruvbox&hide_border=true&area=true" />
 </div>
 
 <h2>
@@ -69,7 +69,7 @@
 </h2>
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=mumumusf&theme=gruvbox&row=1&column=6&no-frame=true" />
+<img alt="成就徽章" src="https://github-profile-trophy.vercel.app/?username=mumumusf&theme=gruvbox&row=1&column=6&no-frame=true" />
 </div>
 
 <h2>
