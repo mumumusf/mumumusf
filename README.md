@@ -60,7 +60,7 @@
 </h2>
 
 <div align="center">
-  <img alt="活跃度" src="https://github-readme-activity-graph.vercel.app/graph?username=mumumusf&theme=gruvbox&hide_border=true&area=true" />
+  <img alt="活跃度" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=mumumusf&theme=gruvbox&hide_border=true&area=true" />
 </div>
 
 <h2>
@@ -69,7 +69,7 @@
 </h2>
 
 <div align="center">
-<img alt="成就徽章" src="https://github-profile-trophy.vercel.app/?username=mumumusf&theme=gruvbox&row=1&column=6&no-frame=true" />
+<img alt="成就徽章" src="https://gitshine.com/trophy?username=mumumusf&theme=gruvbox&row=1&column=6&no-frame=true" />
 </div>
 
 <h2>
